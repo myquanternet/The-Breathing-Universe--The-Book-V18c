@@ -1,4 +1,6 @@
-# The Breathing Universe
+# The Breathing Universe (V18)
+
+<img src="images/cover-v18.jpg" alt="Cover of The Breathing Universe" width="360">
 
 **A New Way of Experiencing Mind, Matter, and Meaning**
 by Arnon Daniel Katz, Second Edition, December 2026
