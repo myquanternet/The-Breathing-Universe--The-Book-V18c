@@ -1,6 +1,6 @@
 # The Breathing Universe (V18)
 
-<img src="images/cover-v18.jpg" alt="Cover of The Breathing Universe" width="360">
+<img src="images/cover.jpg" alt="Cover of The Breathing Universe" width="360">
 
 **A New Physics of Mind, Matter, and Meaning**
 by Arnon Daniel Katz, Second Edition, December 2026
