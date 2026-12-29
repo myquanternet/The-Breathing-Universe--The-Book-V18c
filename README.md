@@ -2,10 +2,10 @@
 
 <img src="images/cover-v18.jpg" alt="Cover of The Breathing Universe" width="360">
 
-**A New Way of Experiencing Mind, Matter, and Meaning**
+**A New Physics of Mind, Matter, and Meaning**
 by Arnon Daniel Katz, Second Edition, December 2026
 
-This book is not intended to be the final word on physics, but rather an opening statement for a new kind of conversation. I invite you to test these ideas against your own experience, for ultimately, the truest laboratory is your own life.
+This book is not intended to be the final word on physics, but rather an opening statement for a new kind of conversation. I invite you to test these ideas against your own experience.
 
 I am not asking you to believe this. I am asking you to hold it for the length of a book.
 
